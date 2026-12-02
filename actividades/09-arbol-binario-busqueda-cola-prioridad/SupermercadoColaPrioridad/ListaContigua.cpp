@@ -9,7 +9,7 @@ bool ListaContigua::isLlena() {
 }
 
 ListaContigua::ListaContigua() {
-	vector = NULL; // No hay que reservar memoria ya que la ListaContigua se crea vacÌa en un principio
+	vector = NULL; // No hay que reservar memoria ya que la ListaContigua se crea vac√≠a en un principio
 	n=0;
 	capacidad=0;
 }
@@ -43,7 +43,7 @@ void ListaContigua::eliminarAlFinal () {
 void ListaContigua::insertar(int posicion, int nuevoValor) {
 	assert(posicion >= 0 && posicion <= n);
 
-	// Si la ListaContigua est· ya llena, antes de insertar ampliamos su capacidad en INCREMENTO
+	// Si la ListaContigua est√° ya llena, antes de insertar ampliamos su capacidad en INCREMENTO
 	if (isLlena()) {
 		vector = (int*)realloc(vector, sizeof(int)*(capacidad + INCREMENTO));
 		capacidad += INCREMENTO;
@@ -76,20 +76,20 @@ void ListaContigua::eliminar(int posicion) {
 void ListaContigua::concatenar(ListaContigua *listaAConcatenar) {
 	assert(listaAConcatenar != NULL);
 	
-	// TamaÒo de la lista a concatenar. Por convenciÛn, cuando tenemos
-	// dos listas, el tamaÒo de una es "n" y el de la otra es "m"
+	// Tama√±o de la lista a concatenar. Por convenci√≥n, cuando tenemos
+	// dos listas, el tama√±o de una es "n" y el de la otra es "m"
 	int m = listaAConcatenar->getN(); 
 	
 	// Primero vamos a ampliar la capacidad para asegurarnos de que los
 	// nuevos elementos quepan. Para curarnos en salud, ampliamos la 
-	// capacidad en el tamaÒo de la listaAConcatenar
+	// capacidad en el tama√±o de la listaAConcatenar
 	// Complejidad temporal O(n) 
 	// Complejidad espacial O(m+n)
 	vector = (int*)realloc(vector, sizeof(int)*(capacidad + m));
 	capacidad += m;
 
-	// Vamos insertando al final elemento a elemento. FÌjate en que insertar un elemento al final
-	// es O(1) si no tenemos que ampliar la capacidad (la cual ya est· ampliada)
+	// Vamos insertando al final elemento a elemento. F√≠jate en que insertar un elemento al final
+	// es O(1) si no tenemos que ampliar la capacidad (la cual ya est√° ampliada)
 	// Complejidad temporal O(m)
 	// Complejidad espacial O(1)
 	for (int i = 0; i < m; i++) {
@@ -98,7 +98,7 @@ void ListaContigua::concatenar(ListaContigua *listaAConcatenar) {
 }
 
 int ListaContigua::buscar(int elementoABuscar) {
-	int posicion = 0; // PosiciÛn actual en donde buscamos
+	int posicion = 0; // Posici√≥n actual en donde buscamos
 	bool encontrado = false; // Nos indica si hemos encontrado o no el elemento
 
 	// Buscamos el elemento hasta que lo encontremos o hasta que lleguemos al final
@@ -107,7 +107,7 @@ int ListaContigua::buscar(int elementoABuscar) {
 		posicion++;
 	}
 
-	// Devolvemos la posiciÛn si lo hemos encontrado, o -1 en caso contrario
+	// Devolvemos la posici√≥n si lo hemos encontrado, o -1 en caso contrario
 	if (encontrado) return (posicion - 1);
 	else return (-1);
 }

@@ -2,10 +2,10 @@
 #include <iomanip>
 using namespace std;
 
-// Representa una solución parcial del problema de optimización genética
+// Representa una soluciÃ³n parcial del problema de optimizaciÃ³n genÃ©tica
 class SolucionParcial {
  public:
-  float x; // Posición del hijo
+  float x; // PosiciÃ³n del hijo
   float y; // Valor del hijo
   void imprimir()
   {

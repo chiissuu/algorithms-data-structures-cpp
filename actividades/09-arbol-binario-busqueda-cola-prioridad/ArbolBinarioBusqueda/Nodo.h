@@ -1,6 +1,6 @@
 #pragma once
 
-// Nodo del árbol binario de búsqueda
+// Nodo del Ã¡rbol binario de bÃºsqueda
 struct Nodo {
 	int contenido; // Contenido del nodo
 	Nodo *padre; // Apunta al padre, o NULL si no tiene

@@ -1,0 +1,14 @@
+# Ejecutables de Linux (se generan sin extensión)
+*
+!*/
+!*.*
+!LICENSE
+
+# Compilados de Windows y objetos
+*.exe
+*.o
+*.out
+
+# Editores
+.vscode/
+.idea/

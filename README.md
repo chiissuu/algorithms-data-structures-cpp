@@ -1,5 +1,7 @@
 # Algoritmos y Estructuras de Datos en C++
 
+[![CI](https://github.com/chiissuu/algorithms-data-structures-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/chiissuu/algorithms-data-structures-cpp/actions/workflows/ci.yml) [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 Actividades y problemas de la asignatura **Análisis y Diseño de Algoritmos** (2º del Grado en Ingeniería del Software, U-TAD, curso 2025-2026).
 
 Cada ejercicio implementa desde cero la estructura de datos o la técnica algorítmica correspondiente, documenta en el código sus **precondiciones y su complejidad temporal y espacial**, e incluye **casos de prueba** (`.in` / `.ans`) en formato DOMjudge.
@@ -39,10 +41,22 @@ g++ -std=c++17 mergesort.cpp -o mergesort && ./mergesort < 1.inMerge
 g++ -std=c++17 mainEnlazada.cpp ListaEnlazada.cpp -o enlazada && ./enlazada < 1.inLEnlazada
 ```
 
+Para compilar todo y comparar la salida de cada programa con sus casos `.ans` de una vez:
+
+```bash
+bash tests/run-tests.sh
+```
+
+GitHub Actions ejecuta este mismo script en cada push.
+
 ## Notas
 
 - Las precondiciones usan `assertdomjudge`, la macro del corrector automático de la asignatura: imprime `ERROR` y termina el programa si no se cumple la condición.
 - Algunas cabeceras marcadas como `NO MODIFICAR` (por ejemplo `Nodo.h`) forman parte de las plantillas proporcionadas por el profesorado. Las implementaciones son mías.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
 
 ## Autor
 
